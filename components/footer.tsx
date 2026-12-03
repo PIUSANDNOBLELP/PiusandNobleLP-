@@ -20,7 +20,7 @@ export default function Footer() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img src="/brand/pius-and-noble-logo.png" alt="Pius and Noble Legal Practitioners" className="h-12 w-12" />
             <p className="font-display text-lg font-black leading-none">
-              PIUS <span className="text-gold">&amp;</span> NOBLE LP
+              PIUS <span className="text-gold">AND</span> NOBLE LP
             </p>
           </div>
           <p className="mt-2 text-[0.65rem] font-semibold uppercase tracking-[0.28em] text-gold">

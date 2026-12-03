@@ -8,7 +8,7 @@ export default function Intro() {
     >
       <img src="/brand/pius-and-noble-logo.png" alt="" className="intro-mark h-24 w-24 md:h-32 md:w-32" />
       <p className="intro-word font-display text-sm font-bold text-paper md:text-base">
-        PIUS <span className="text-gold">&amp;</span> NOBLE LP
+        PIUS <span className="text-gold">AND</span> NOBLE LP
       </p>
     </div>
   );
