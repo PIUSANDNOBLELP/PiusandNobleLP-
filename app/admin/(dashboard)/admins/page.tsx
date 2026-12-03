@@ -4,7 +4,7 @@ import { requireAdmin } from "@/lib/auth/dal";
 import { InviteForm } from "@/components/admin/invite-form";
 import { ConfirmAction } from "@/components/admin/confirm-action";
 
-export const metadata = { title: "Admins | Admin | Pius & Noble LP" };
+export const metadata = { title: "Admins | Admin | Pius and Noble Legal Practitioners" };
 
 export default async function AdminsPage() {
   const current = await requireAdmin();

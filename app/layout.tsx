@@ -38,29 +38,29 @@ const SITE_DESCRIPTION =
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: "Pius & Noble LP",
+  title: "Pius and Noble Legal Practitioners",
   description: SITE_DESCRIPTION,
-  applicationName: "Pius & Noble LP",
-  authors: [{ name: "Pius & Noble LP" }],
+  applicationName: "Pius and Noble Legal Practitioners",
+  authors: [{ name: "Pius and Noble Legal Practitioners" }],
   openGraph: {
     type: "website",
     locale: "en_NG",
     url: SITE_URL,
-    siteName: "Pius & Noble LP",
-    title: "Pius & Noble LP",
+    siteName: "Pius and Noble Legal Practitioners",
+    title: "Pius and Noble Legal Practitioners",
     description: SITE_DESCRIPTION,
     images: [
       {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Pius & Noble LP — Legal Practitioners, Abuja, Nigeria",
+        alt: "Pius and Noble Legal Practitioners — Legal Practitioners, Abuja, Nigeria",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Pius & Noble LP",
+    title: "Pius and Noble Legal Practitioners",
     description: SITE_DESCRIPTION,
     images: ["/og-image.png"],
   },

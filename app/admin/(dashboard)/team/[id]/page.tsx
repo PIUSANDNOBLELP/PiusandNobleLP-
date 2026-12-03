@@ -1,9 +1,9 @@
-import { notFound } from "next/navigation";
+﻿import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { TeamForm } from "@/components/admin/team-form";
 import BackLink from "@/components/back-link";
 
-export const metadata = { title: "Edit team member | Admin | Pius & Noble LP" };
+export const metadata = { title: "Edit team member | Admin | Pius and Noble Legal Practitioners" };
 
 export default async function EditTeamMemberPage({
   params,

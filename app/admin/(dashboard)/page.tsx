@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 
-export const metadata = { title: "Overview | Admin | Pius & Noble LP" };
+export const metadata = { title: "Overview | Admin | Pius and Noble Legal Practitioners" };
 
 async function getStats() {
   const [teamTotal, teamPublished, insights, updates, admins] = await Promise.all([

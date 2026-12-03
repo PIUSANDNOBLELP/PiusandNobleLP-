@@ -46,7 +46,7 @@ const details: {
   {
     slug: "litigation-and-dispute-resolution",
     name: "Litigation and Dispute Resolution",
-    body: "Our litigation practice covers both civil and criminal matters across all practice areas, providing robust representation in legal disputes at every level — from negotiation and mediation through to the Court of Appeal and the Supreme Court of Nigeria. We pair this with alternative dispute resolution (ADR) to resolve matters outside of court where that best protects the client's commercial outcome. Our Managing Partner has prosecuted and defended matters at the Supreme Court, achieving binding precedents, including representing NDIC in successful Supreme Court matters.",
+    body: "Our litigation practice covers both civil and criminal matters across all practice areas, providing robust representation in legal disputes at every level — from negotiation and mediation through to litigation, including before the Court of Appeal and the Supreme Court of Nigeria. We pair this with Alternative Dispute Resolution (ADR) to resolve matters outside of court where it best protects our client's commercial outcome. Our Managing Partner has prosecuted and defended matters at the Supreme Court, achieving binding precedents, including representing NDIC in successful Supreme Court matters.",
     services: [
       "Civil and criminal litigation",
       "Arbitration and mediation (ADR)",
@@ -66,7 +66,7 @@ const details: {
   {
     slug: "data-protection-and-privacy",
     name: "Data Protection and Privacy",
-    body: "We advise on the full range of data-protection and privacy compliance obligations under the Nigeria Data Protection Act (NDPA) 2023 and its General Application and Implementation Directive (GAID) 2025 — including compliance audits, registration and Compliance Audit Return (CAR) filings with the NDPC, privacy policies and data-processing agreements, cross-border transfers, impact assessments and breach response. We support data controllers and processors across finance, energy, health and technology, and hold active membership of the Data Protection Professionals Network (DPLAN).",
+    body: "We advise on the full range of data protection and privacy compliance obligations under the Nigeria Data Protection Act (NDPA) 2023 and its General Application and Implementation Directive (GAID) 2025 — including registration, compliance and Compliance Audit Return (CAR) filings with the NDPC, privacy policies and data-processing agreements, cross-border transfers, impact assessments and breach response. We support data controllers and processors across finance, energy, health and technology, and hold active membership of the Data Privacy Lawyers Association of Nigeria (DPLAN).",
     services: [
       "NDPA compliance audits and CAR filings",
       "Privacy policies and data-processing agreements",
@@ -76,7 +76,7 @@ const details: {
   {
     slug: "artificial-intelligence",
     name: "Artificial Intelligence",
-    body: "As artificial intelligence becomes increasingly embedded in how businesses operate, we advise on the legal and regulatory issues arising from the development, deployment and use of AI systems in Nigeria — guidance aligned with the National Artificial Intelligence Strategy (NAIS) and emerging NITDA guidelines, plus the overlap between AI governance and data-protection obligations under the NDPA 2023. Our services span AI governance and risk advisory, review and negotiation of AI vendor and licensing agreements, and IP and liability considerations around AI-generated content and automated decision-making.",
+    body: "As artificial intelligence becomes increasingly embedded in how businesses operate, we advise on the legal and regulatory issues arising from the development, deployment and use of AI systems in Nigeria, aligned with the National Artificial Intelligence Strategy (NAIS) and emerging guidelines from the National Information Technology Development Agency (NITDA), plus the overlap between AI governance and data protection obligations under the NDPA 2023. Our services span AI governance and risk advisory, review and negotiation of AI vendor and licensing agreements, and IP and liability considerations around AI-generated content and automated decision-making.",
     services: [
       "AI governance and risk advisory",
       "AI vendor and licensing agreements",

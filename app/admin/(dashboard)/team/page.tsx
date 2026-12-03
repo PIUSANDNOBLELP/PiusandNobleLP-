@@ -3,7 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { deleteTeamMember } from "@/lib/actions/team";
 import { ConfirmAction } from "@/components/admin/confirm-action";
 
-export const metadata = { title: "Team | Admin | Pius & Noble LP" };
+export const metadata = { title: "Team | Admin | Pius and Noble Legal Practitioners" };
 
 export default async function AdminTeamPage() {
   const members = await prisma.teamMember.findMany({ orderBy: { displayOrder: "asc" } });

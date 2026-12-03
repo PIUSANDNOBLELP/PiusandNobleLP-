@@ -3,7 +3,7 @@ import Footer from "@/components/footer";
 import { ContactForm } from "@/components/contact-form";
 
 export const metadata = {
-  title: "Contact | Pius & Noble LP",
+  title: "Contact | Pius and Noble Legal Practitioners",
   robots: { index: false, follow: false },
 };
 

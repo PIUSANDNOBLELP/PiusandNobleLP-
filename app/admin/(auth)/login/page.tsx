@@ -1,6 +1,6 @@
 import { LoginForm } from "@/components/admin/login-form";
 
-export const metadata = { title: "Sign in | Pius & Noble LP" };
+export const metadata = { title: "Sign in | Pius and Noble Legal Practitioners" };
 
 export default function AdminLoginPage() {
   return (

@@ -26,7 +26,7 @@ export default function Nav() {
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img src="/brand/pius-and-noble-logo.png" alt="" className="h-10 w-10 transition-transform duration-500 group-hover:rotate-[-8deg]" />
           <span className="font-display text-sm font-black leading-none tracking-wide">
-            PIUS <span className="text-gold">&amp;</span> NOBLE
+            PIUS <span className="text-gold">AND</span> NOBLE
             <span className="block text-[0.6rem] font-medium tracking-[0.35em] text-paper/60">LEGAL PRACTITIONERS</span>
           </span>
         </Link>

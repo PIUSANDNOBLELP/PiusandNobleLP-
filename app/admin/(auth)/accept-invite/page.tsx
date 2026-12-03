@@ -1,7 +1,7 @@
 import { getInviteByToken } from "@/lib/auth/invite";
 import { AcceptInviteForm } from "@/components/admin/accept-invite-form";
 
-export const metadata = { title: "Accept invite | Pius & Noble LP" };
+export const metadata = { title: "Accept invite | Pius and Noble Legal Practitioners" };
 
 export default async function AcceptInvitePage({
   searchParams,

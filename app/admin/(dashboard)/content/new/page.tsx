@@ -1,6 +1,6 @@
 import { ContentForm } from "@/components/admin/content-form";
 
-export const metadata = { title: "New item | Admin | Pius & Noble LP" };
+export const metadata = { title: "New item | Admin | Pius and Noble Legal Practitioners" };
 
 export default function NewContentPage() {
   return (

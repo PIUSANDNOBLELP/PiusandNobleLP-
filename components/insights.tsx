@@ -32,7 +32,7 @@ export default async function Insights({ limit }: { limit?: number } = {}) {
             </h2>
             <p className="mt-8 max-w-xl text-lg leading-relaxed text-paper/60">
               Insights, explainers and updates on law and practice, written by the lawyers
-              at Pius &amp; Noble LP. We publish insights on the judgments, regulations and
+              at Pius and Noble Legal Practitioners. We publish insights on the judgments, regulations and
               developments that affect our clients and the sectors they work in.
             </p>
           </Reveal>

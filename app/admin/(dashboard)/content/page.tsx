@@ -3,7 +3,7 @@ import { prisma } from "@/lib/prisma";
 import { deleteContent } from "@/lib/actions/content";
 import { ConfirmAction } from "@/components/admin/confirm-action";
 
-export const metadata = { title: "Insights & Updates | Admin | Pius & Noble LP" };
+export const metadata = { title: "Insights & Updates | Admin | Pius and Noble Legal Practitioners" };
 
 export default async function AdminContentPage() {
   const items = await prisma.content.findMany({ orderBy: { createdAt: "desc" } });

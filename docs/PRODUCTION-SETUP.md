@@ -1,6 +1,6 @@
 # Production setup — accounts & credentials
 
-Moving the Pius & Noble LP website from the development environment to the
+Moving the Pius and Noble Legal Practitioners website from the development environment to the
 firm's own production accounts. Each service below needs an account created
 **by the firm** (or transferred to it), and the listed values shared with the
 developer.
@@ -91,7 +91,7 @@ Used to deliver website enquiries to the firm's inbox.
 | `RESEND_API_KEY` | Resend → API Keys | `re_••••••••` |
 | `CONTACT_TO_EMAIL` | Firm inbox that receives enquiries | `info@piusandnoblelp.com` |
 | `CONTACT_FROM_EMAIL` | Verified sender in Resend | `website@piusandnoblelp.com` |
-| `CONTACT_FROM_NAME` | Display name on the email | `Pius & Noble LP` |
+| `CONTACT_FROM_NAME` | Display name on the email | `Pius and Noble Legal Practitioners` |
 | `APP_URL` | Production site URL (server-side only) | `https://piusandnoblelp.com` |
 | `ADMIN_SEED_EMAIL` | First admin login (change after) | `admin@piusandnoblelp.com` |
 | `ADMIN_SEED_PASSWORD` | First admin password (change after) | a strong password |

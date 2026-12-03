@@ -14,7 +14,7 @@ export default async function AdminDashboardLayout({
     <div className="flex min-h-screen bg-paper">
       <aside className="flex w-64 flex-col border-r border-ink/10 bg-paper-deep px-6 py-8">
         <Link href="/" className="font-display text-xl font-black leading-tight">
-          Pius &amp; Noble
+          Pius and Noble
         </Link>
         <p className="mt-1 text-xs uppercase tracking-[0.25em] text-gold-deep">Admin</p>
 

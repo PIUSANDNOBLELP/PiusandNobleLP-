@@ -28,7 +28,7 @@ export function buildEnquiryHtml(data: ContactEnquiry): string {
     <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:600px;margin:0 auto;background:#ffffff;border:1px solid #e9e2d3;">
       <tr>
         <td style="background:#0d0c0b;padding:26px 32px;">
-          <p style="margin:0;color:#f5f1e8;font-size:17px;letter-spacing:1px;font-weight:700;">PIUS &amp; NOBLE LP</p>
+          <p style="margin:0;color:#f5f1e8;font-size:17px;letter-spacing:1px;font-weight:700;">Pius and Noble Legal Practitioners</p>
           <p style="margin:5px 0 0;color:#f0a53a;font-size:11px;letter-spacing:3px;text-transform:uppercase;">Legal Practitioners &middot; Abuja</p>
         </td>
       </tr>
@@ -56,7 +56,7 @@ export function buildEnquiryHtml(data: ContactEnquiry): string {
       </tr>
       <tr>
         <td style="padding:18px 32px;border-top:1px solid #e9e2d3;font-size:12px;color:#8a8377;">
-          Sent from the Pius &amp; Noble LP website contact form. Reply to this email to respond directly.
+          Sent from the Pius and Noble Legal Practitioners website contact form. Reply to this email to respond directly.
         </td>
       </tr>
     </table>
@@ -75,6 +75,6 @@ export function buildEnquiryText(data: ContactEnquiry): string {
     "Message:",
     data.message,
     "",
-    "— Sent from the Pius & Noble LP website contact form.",
+    "— Sent from the Pius and Noble Legal Practitioners website contact form.",
   ].join("\n");
 }

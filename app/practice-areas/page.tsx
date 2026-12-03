@@ -6,7 +6,7 @@ import Capabilities from "@/components/capabilities";
 import PracticeAreaScroll from "@/components/practice-area-scroll";
 
 export const metadata = {
-  title: "Practice Areas | Pius & Noble LP",
+  title: "Practice Areas | Pius and Noble Legal Practitioners",
   description:
     "Six practice areas, one standard: commercial & corporate law, real estate, litigation & dispute resolution, energy & natural resources, data protection and artificial intelligence.",
 };

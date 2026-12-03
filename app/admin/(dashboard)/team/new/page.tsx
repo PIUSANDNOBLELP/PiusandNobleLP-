@@ -1,6 +1,6 @@
 import { TeamForm } from "@/components/admin/team-form";
 
-export const metadata = { title: "Add team member | Admin | Pius & Noble LP" };
+export const metadata = { title: "Add team member | Admin | Pius and Noble Legal Practitioners" };
 
 export default function NewTeamMemberPage() {
   return (

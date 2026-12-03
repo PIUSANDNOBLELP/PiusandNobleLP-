@@ -1,9 +1,9 @@
-import { notFound } from "next/navigation";
+﻿import { notFound } from "next/navigation";
 import { prisma } from "@/lib/prisma";
 import { LegalPageForm } from "@/components/admin/legal-page-form";
 import BackLink from "@/components/back-link";
 
-export const metadata = { title: "Edit page | Admin | Pius & Noble LP" };
+export const metadata = { title: "Edit page | Admin | Pius and Noble Legal Practitioners" };
 
 export default async function EditLegalPagePage({
   params,

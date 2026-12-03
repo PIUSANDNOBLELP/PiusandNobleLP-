@@ -139,7 +139,7 @@ export const INSIGHTS: InsightSeed[] = [
       "The Federal High Court's judgment in JB Daudu SAN v. NIC strikes down the BVN mandate for insurance and affirms the principle of data minimisation.",
     coverImage: "/photos/insight-justice.jpg",
     publishedAt: "2026-07-15",
-    authorName: "Pius & Noble LP",
+    authorName: "Pius and Noble Legal Practitioners",
     bodyHtml: `
 <h2>Introduction</h2>
 <p>In recent years, public institutions in Nigeria have increasingly collected and processed substantial amounts of personal information, ranging from National Identity Numbers (NIN) and Bank Verification Numbers (BVN) to biometric voters' records. However, the misuse and mishandling of these sensitive personal data pose severe risks to public trust and individual privacy. Reports emanating from the media frequently highlight unauthorized access, data leaks, and third-party commercial exploitation, where personal information held by government agencies ends up on illegitimate online platforms for nominal fees. Public accountability with regard to the handling of personal data is almost non-existent.</p>

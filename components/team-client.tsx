@@ -289,7 +289,7 @@ function MemberModal({
           <div className="pointer-events-none absolute inset-y-0 right-0 w-px bg-gold/30" aria-hidden />
           <div className="absolute left-6 top-6 flex items-center gap-2 md:left-8 md:top-8">
             <span className="h-1.5 w-1.5 rounded-full bg-gold" aria-hidden />
-            <span className="text-[0.6rem] uppercase tracking-[0.3em] text-paper/70">Pius &amp; Noble LP</span>
+            <span className="text-[0.6rem] uppercase tracking-[0.3em] text-paper/70">Pius and Noble Legal Practitioners</span>
           </div>
         </div>
 

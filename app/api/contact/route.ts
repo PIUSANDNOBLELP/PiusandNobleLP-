@@ -38,7 +38,7 @@ export async function POST(request: Request) {
   const apiKey = process.env.RESEND_API_KEY;
   const to = process.env.CONTACT_TO_EMAIL;
   const from = process.env.CONTACT_FROM_EMAIL;
-  const fromName = process.env.CONTACT_FROM_NAME || "Pius & Noble LP";
+  const fromName = process.env.CONTACT_FROM_NAME || "Pius and Noble Legal Practitioners";
 
   if (!apiKey || !to || !from) {
     return NextResponse.json(

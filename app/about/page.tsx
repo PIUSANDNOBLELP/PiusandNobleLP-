@@ -7,9 +7,9 @@ import { Eye, Target } from "lucide-react";
 import { PRACTICE_AREAS, practiceAreaHref } from "@/lib/practice-areas";
 
 export const metadata = {
-  title: "About Us | Pius & Noble LP",
+  title: "About Us | Pius and Noble Legal Practitioners",
   description:
-    "Pius & Noble LP is an Abuja-based law firm delivering cutting-edge legal solutions across commercial, real estate, litigation and ADR — built on excellence, efficiency, accessibility and personalised service.",
+    "Pius and Noble Legal Practitioners is an Abuja-based law firm delivering cutting-edge legal solutions across commercial, real estate, litigation and ADR — built on excellence, efficiency, accessibility and personalised service.",
 };
 
 const principles = [
@@ -122,7 +122,7 @@ export default function AboutPage() {
                 Six practice areas.<br />One disciplined standard.
               </h2>
               <p className="mt-6 max-w-2xl text-lg leading-relaxed text-mute">
-                Pius &amp; Noble Legal Practitioners, based in Abuja, Nigeria, is a distinguished
+                Pius and Noble Legal Practitioners, based in Abuja, Nigeria, is a distinguished
                 law firm recognised for its comprehensive legal services. Our practice spans six
                 areas, delivered by a robust team of seasoned professionals committed to
                 cutting-edge legal solutions for local and international clientele.

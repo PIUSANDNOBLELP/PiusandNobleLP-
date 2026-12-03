@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { prisma } from "@/lib/prisma";
 
-export const metadata = { title: "Pages | Admin | Pius & Noble LP" };
+export const metadata = { title: "Pages | Admin | Pius and Noble Legal Practitioners" };
 
 export default async function AdminPagesPage() {
   const pages = await prisma.legalPage.findMany({ orderBy: { title: "asc" } });

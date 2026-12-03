@@ -1,4 +1,4 @@
-import { notFound } from "next/navigation";
+﻿import { notFound } from "next/navigation";
 import Nav from "@/components/nav";
 import Footer from "@/components/footer";
 import Reveal from "@/components/reveal";
@@ -13,9 +13,9 @@ export async function generateMetadata({
 }) {
   const { slug } = await params;
   const insight = await getInsightBySlug(slug);
-  if (!insight) return { title: "Insight | Pius & Noble LP" };
+  if (!insight) return { title: "Insight | Pius and Noble Legal Practitioners" };
   return {
-    title: `${insight.title} | Pius & Noble LP`,
+    title: `${insight.title} | Pius and Noble Legal Practitioners`,
     description: insight.excerpt ?? undefined,
     openGraph: {
       type: "article",
