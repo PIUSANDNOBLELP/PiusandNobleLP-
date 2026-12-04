@@ -66,10 +66,10 @@ const details: {
   {
     slug: "data-protection-and-privacy",
     name: "Data Protection and Privacy",
-    body: "We advise on the full range of data protection and privacy compliance obligations under the Nigeria Data Protection Act (NDPA) 2023 and its General Application and Implementation Directive (GAID) 2025 — including registration, compliance and Compliance Audit Return (CAR) filings with the NDPC, privacy policies and data-processing agreements, cross-border transfers, impact assessments and breach response. We support data controllers and processors across finance, energy, health and technology, and hold active membership of the Data Privacy Lawyers Association of Nigeria (DPLAN).",
+    body: "We advise on the full range of data protection and privacy compliance obligations under the Nigeria Data Protection Act (NDPA) 2023 and its General Application and Implementation Directive (GAID) 2025 — including registration, compliance and Compliance Audit Return (CAR) filings with the NDPC, privacy policies and data protection agreements, cross-border transfers, impact assessments and breach response. We support data controllers and processors across finance, energy, health and technology, and hold active membership of the Data Privacy Lawyers Association of Nigeria (DPLAN).",
     services: [
       "NDPA compliance audits and CAR filings",
-      "Privacy policies and data-processing agreements",
+      "Privacy policies and data protection agreements",
       "Breach response and regulatory engagement",
     ],
   },
